@@ -33,7 +33,7 @@ int main(void) {
             if (d1 <= 0 || d2 <= 0)
                 printf("Ошибка: диагонали должны быть положительными.\n");
             else
-                printf("Площадь = %.2lf\n", rhombusAreaDiag(d1, d2));
+                printf("Площадь ромба = %.2lf\n", rhombusAreaDiag(d1, d2));
             break;
         }
         case 2: {
@@ -43,7 +43,7 @@ int main(void) {
             if (a <= 0)
                 printf("Ошибка: сторона должна быть положительной.\n");
             else
-                printf("Периметр = %.2lf\n", rhombusPerimeter(a));
+                printf("Периметр ромба = %.2lf\n", rhombusPerimeter(a));
             break;
         }
         // === КОНЕЦ БЛОКА ОБРАБОТКИ ===
